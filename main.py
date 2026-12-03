@@ -1,5 +1,7 @@
 import os
 
+# Logika angka prediksi: retracement 50% dari penurunan $8.079
+# ($58.934 -> $50.855) mendarat di $54.900; invalidasi bila penutupan di bawah $50.855.
 ENTRY = (
     "Bitcoin closes Dec 6 at $54,900. The 11% crash from $58,934 to the "
     "$50,855 intraday low was driven by record ETF outflows and Fed fear, "
